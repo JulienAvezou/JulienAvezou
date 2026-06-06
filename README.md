@@ -44,6 +44,10 @@ I write about:
 
 📖 DEV Community: https://dev.to/javz
 
+## 🤓 Fun Fact
+
+Kayaked around Corsica island in 30 days.
+
 ## 🌎 Connect
 
 * LinkedIn: https://linkedin.com/in/julienavezou
