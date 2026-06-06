@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Julien 👋
 
-<!--
-**JulienAvezou/JulienAvezou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer based in Toronto.
 
-Here are some ideas to get you started:
+Previously at Klarna, where I worked on fintech systems serving millions of customers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building AI-powered developer tools, AI products, and frameworks that help engineers work effectively alongside AI.
+
+## 🚀 Current Projects
+
+### Jots
+
+AI-powered reflection platform for engineers.
+
+* 380+ signups
+* #3 Product of the Day on Product Hunt
+
+### Thinking Engineer Toolkit
+
+Frameworks and exercises designed to help developers use AI without outsourcing their thinking.
+
+### ModeCheck
+
+Browser extension helping developers choose the right thinking mode when working with AI.
+
+## 🛠️ Technologies
+
+TypeScript • JavaScript • React • Next.js • Node.js
+
+AWS • Docker • PostgreSQL • Kafka
+
+LLMs • RAG • OpenAI APIs
+
+Ruby • Ruby on Rails
+
+## ✍️ Writing
+
+I write about:
+
+* AI-assisted software engineering
+* Developer productivity
+* Critical thinking
+* Product building
+
+📖 DEV Community: https://dev.to/javz
+
+## 🌎 Connect
+
+* LinkedIn: https://linkedin.com/in/julienavezou
+* GitHub: https://github.com/JulienAvezou
+
+Always happy to connect with recruiters, fellow builders, engineers.
